@@ -1,5 +1,3 @@
-#📱 Electronic Device Shopping Cart
-
 ## Project Description
 
 This project is an **Electronic Device Shopping Cart System** built using **Object-Oriented Programming (OOP)** principles in Python.
@@ -22,9 +20,9 @@ The project demonstrates:
 
 ---
 
-## 🏗️ System Design
+## System Design
 
-### 🔹 Base Class: `Device`
+###  Base Class: `Device`
 
 Common attributes for all devices:
 
@@ -43,7 +41,7 @@ Common methods:
 
 ---
 
-### 📱 Smartphone (inherits from Device)
+### Smartphone (inherits from Device)
 
 Additional attributes:
 
@@ -57,7 +55,7 @@ Additional methods:
 
 ---
 
-### 💻 Laptop (inherits from Device)
+### Laptop (inherits from Device)
 
 Additional attributes:
 
@@ -71,7 +69,7 @@ Additional methods:
 
 ---
 
-### 📲 Tablet (inherits from Device)
+### Tablet (inherits from Device)
 
 Additional attributes:
 
@@ -85,7 +83,7 @@ Additional methods:
 
 ---
 
-### 🛒 Cart Class
+### Cart Class
 
 Attributes:
 
@@ -102,7 +100,7 @@ Methods:
 
 ---
 
-## 📊 UML Class Diagram
+## UML Class Diagram
 
 ```
 Device
@@ -145,7 +143,7 @@ Cart
 
 ---
 
-## 🚀 How to Run the Program
+## How to Run the Program
 
 1. Install **Python 3.x**
 2. Download the project
@@ -158,7 +156,7 @@ python main.py
 
 ---
 
-## 💻 Program Menu
+## Program Menu
 
 When running, the user sees:
 
@@ -171,7 +169,7 @@ When running, the user sees:
 
 ---
 
-## 🧪 Sample Run
+## Sample Run
 
 ```
 ====== ELECTRONIC STORE ======
